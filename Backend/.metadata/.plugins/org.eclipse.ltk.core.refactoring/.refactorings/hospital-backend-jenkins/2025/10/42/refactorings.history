@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;hospital-backend-jenkins/src/test/java/com/klu/ecommerce&apos; to &apos;hospital&apos;" description="Rename resource &apos;ecommerce&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/test/java/com/klu/ecommerce" name="hospital" stamp="1760763710510" updateReferences="true"/>
+</session>
